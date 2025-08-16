@@ -104,4 +104,11 @@ https://doi.org/10.1007/978-1-4757-4296-1
 
 ## Miscellaneous
 
-- Derman, E. (2004) My Life as a Quant: Reflections on Physics and Finance. Wiley. 
+- Derman, E. (2004) [My Life as a Quant: Reflections on Physics and Finance.](https://www.wiley.com/en-us/My+Life+as+a+Quant%3A+Reflections+on+Physics+and+Finance-p-9780470192733) Wiley.
+  - Available online [Here](https://download.e-bookshelf.de/download/0000/5845/30/L-G-0000584530-0002384412.pdf)
+
+- Thorp, Edward O. (2017)  A Man for All Markets: Beating the Odds, from Las Vegas to Wall Street. Oneworld Publications
+ 
+- Zuckerman, Gregory (2023) [The Man Who Solved the Market: How Jim Simons Launched the Quant Revolution.](https://www.penguin.co.uk/books/305838/the-man-who-solved-the-market-by-zuckerman-gregory/9780241309735) Penguin.
+
+- 
