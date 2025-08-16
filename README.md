@@ -101,3 +101,7 @@ https://doi.org/10.1007/978-1-4757-4296-1
 - Gatheral, J. (2006) [The Volatility Surface: A Practitioners Guide.](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119202073) John Wiley and Sons, New York.
 - Bergomi, L. (2015), [Stochastic volatility modeling.](https://www.routledge.com/Stochastic-Volatility-Modeling/Bergomi/p/book/9781482244069?utm_source=author&utm_medium=shared_link&utm_campaign=B043137_jm1_5ll_6rm_t081_1al_stochasticvolatilitymodelingauthorshare) First edition., Chapman and Hall/CRC, an imprint of Taylor and Francis, Boca Raton, FL.
 
+
+## Miscellaneous
+
+- Derman, E. (2004) My Life as a Quant: Reflections on Physics and Finance. Wiley. 
