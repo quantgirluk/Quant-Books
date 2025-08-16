@@ -59,7 +59,16 @@ A curated list of must read Quant-Books
 - Alos, E., & Lorite, D.G. (2024). [Malliavin Calculus in Finance: Theory and Practice (2nd ed.).](https://www.taylorfrancis.com/books/mono/10.1201/9781032636382/malliavin-calculus-finance-elisa-alos-david-garcia-lorite) Chapman and Hall/CRC. https://doi.org/10.1201/9781032636382
   - Available online [(1st edition)](https://probability.knu.ua/userfiles/myus/Alos,%20David%20Garcia%20Lorite%20-%20Malliavin%20Calculus%20in%20Finance_%20Theory%20and%20Practice-Chapman%20and%20Hall_CRC%20(2021)%20(1).pdf)
 
+## Miscellaneous
 
+- Derman, E. (2004) [My Life as a Quant: Reflections on Physics and Finance.](https://www.wiley.com/en-us/My+Life+as+a+Quant%3A+Reflections+on+Physics+and+Finance-p-9780470192733) Wiley.
+  - Available online [Here](https://download.e-bookshelf.de/download/0000/5845/30/L-G-0000584530-0002384412.pdf)
+
+- Thorp, Edward O. (2017)  A Man for All Markets: Beating the Odds, from Las Vegas to Wall Street. Oneworld Publications
+ 
+- Zuckerman, Gregory (2023) [The Man Who Solved the Market: How Jim Simons Launched the Quant Revolution.](https://www.penguin.co.uk/books/305838/the-man-who-solved-the-market-by-zuckerman-gregory/9780241309735) Penguin.
+
+- Rishi K. Narang (2024) [Inside the Black Box: A Simple Guide to Systematic Investing.](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118662717) Third Edition. Wiley Finance.
     
 ## Monte Carlo and Computational Methods
 
@@ -101,14 +110,3 @@ https://doi.org/10.1007/978-1-4757-4296-1
 - Gatheral, J. (2006) [The Volatility Surface: A Practitioners Guide.](https://onlinelibrary.wiley.com/doi/book/10.1002/9781119202073) John Wiley and Sons, New York.
 - Bergomi, L. (2015), [Stochastic volatility modeling.](https://www.routledge.com/Stochastic-Volatility-Modeling/Bergomi/p/book/9781482244069?utm_source=author&utm_medium=shared_link&utm_campaign=B043137_jm1_5ll_6rm_t081_1al_stochasticvolatilitymodelingauthorshare) First edition., Chapman and Hall/CRC, an imprint of Taylor and Francis, Boca Raton, FL.
 
-
-## Miscellaneous
-
-- Derman, E. (2004) [My Life as a Quant: Reflections on Physics and Finance.](https://www.wiley.com/en-us/My+Life+as+a+Quant%3A+Reflections+on+Physics+and+Finance-p-9780470192733) Wiley.
-  - Available online [Here](https://download.e-bookshelf.de/download/0000/5845/30/L-G-0000584530-0002384412.pdf)
-
-- Thorp, Edward O. (2017)  A Man for All Markets: Beating the Odds, from Las Vegas to Wall Street. Oneworld Publications
- 
-- Zuckerman, Gregory (2023) [The Man Who Solved the Market: How Jim Simons Launched the Quant Revolution.](https://www.penguin.co.uk/books/305838/the-man-who-solved-the-market-by-zuckerman-gregory/9780241309735) Penguin.
-
-- Rishi K. Narang (2024) [Inside the Black Box: A Simple Guide to Systematic Investing.](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118662717) Third Edition. Wiley Finance.
