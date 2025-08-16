@@ -111,4 +111,4 @@ https://doi.org/10.1007/978-1-4757-4296-1
  
 - Zuckerman, Gregory (2023) [The Man Who Solved the Market: How Jim Simons Launched the Quant Revolution.](https://www.penguin.co.uk/books/305838/the-man-who-solved-the-market-by-zuckerman-gregory/9780241309735) Penguin.
 
-- 
+- Rishi K. Narang (2024) [Inside the Black Box: A Simple Guide to Systematic Investing.](https://onlinelibrary.wiley.com/doi/book/10.1002/9781118662717) Third Edition. Wiley Finance.
