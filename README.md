@@ -4,15 +4,18 @@ A curated list of must read Quant-Books
 
 ## Commodities 
 
-- Taylor, F. (2012). [Mastering the commodities markets : a step-by-step guide to the markets, products and their trading (Electronic ed.).](https://go.oreilly.com/stanford-university/library/view/-/9780273768128/?ar) Pearson. 
+- Taylor, F. (2012). [Mastering the commodities markets : a step-by-step guide to the markets, products and their trading (Electronic ed.).](https://go.oreilly.com/stanford-university/library/view/-/9780273768128/?ar) Pearson.
+
+- Kaminski V. (2012) Energy Markets, Risk.
+
 - Clark, Iain J. (2014) [Commodity Option Pricing: A Practitioner's Guide.] Wiley
   - Available online [Here](https://library.wbi.ac.id/repository/55.pdf)
-  
+
+- Swindle G. (2014) [Valuation and Risk Management in Energy Markets.](https://www.cambridge.org/core/books/valuation-and-risk-management-in-energy-markets/2023594937C63BD48803E9DDECBC4CDB) Cambridge University Press.
+
 - Neil C. Schofield (2021) [Commodity Derivatives: Markets and Applications, 2nd Edition.](https://www.wiley.com/en-be/Commodity+Derivatives%3A+Markets+and+Applications%2C+2nd+Edition-p-9781119349105) ISBN: 978-1-119-34910-5. Wiley
   
 - Bouchouev, I. (2023). [Virtual Barrels: Quantitative Trading in the Oil Market.](https://link.springer.com/book/10.1007/978-3-031-36151-7) Switzerland: Springer Nature Switzerland.
-
-
 
 ## Credit
 
