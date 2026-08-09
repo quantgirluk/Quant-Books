@@ -17,6 +17,7 @@ A curated list of must read Quant-Books
   
 - Bouchouev, I. (2023). [Virtual Barrels: Quantitative Trading in the Oil Market.](https://link.springer.com/book/10.1007/978-3-031-36151-7) Switzerland: Springer Nature Switzerland.
 
+
 ## Credit
 
 - Bielecki, T.R. and Rutkowski, M. (2002) [Credit Risk: Modeling, Valuation and Hedging.](https://link.springer.com/book/10.1007/978-3-662-04821-4) Springer, Berlin.
@@ -84,6 +85,15 @@ A curated list of must read Quant-Books
 ## Probability Theory
 - Capinski, M. and Kopp, E., (2004). [Measure, integral and probability](https://link.springer.com/book/10.1007/978-1-4471-0645-6). 2nd ed. London: Springer.
   - [Available online](https://s2pnd-matematika.fkip.unpatti.ac.id/wp-content/uploads/2019/03/Marek-Capinski-Peter-E.-Kopp-Measure-integral-and-probability-Springer-2004.pdf)
+
+
+## Programming
+
+- Meyers, S. (2005). Effective C++: 55 specific ways to improve your programs and designs (3rd ed.). Addison-Wesley.
+- Martin, R. C. (2008). Clean code: A handbook of agile software craftsmanship. Prentice Hall.
+- Meyers, S. (2015). Effective Modern C++: 42 specific ways to improve your use of C++11 and C++14. O'Reilly Media.
+- Stroustrup, B. (2022). A Tour of C++ (3rd ed.). Addison-Wesley Professional.
+- Stroustrup, B. (2024). Programming: Principles and practice using C++ (3rd ed.). Addison-Wesley Professional.
 
 ## Statistics
 
